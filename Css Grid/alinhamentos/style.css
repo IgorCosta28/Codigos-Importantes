@@ -1,0 +1,46 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    width: 100%;
+    height: 100%;   
+}
+.container {
+    background: black;
+    width: 100vw;
+    height: 100vh;
+    display: grid;/*Iniciar o grid*/
+    grid-template-columns: 1fr 1fr 1fr;/*Crias as colunas medida fr(flex)*/
+    grid-template-rows: 1fr 1fr 1fr;/*Cria as linhas*/
+    grid-gap: 5px;
+
+    /*Alinhamento da grid*/
+    /*justify-content: --> alinha na horizontal*/
+    /*justify-content: space-around;/*espaços iguais ao redor do elementos*/
+    /*justify-content: space-between;/*espaços iguais entre os elementos*/
+    /*justify-content: space-evenly;/*espaços iguais entre os elementos so que continuos*/
+    
+    /*align-content: --> Alinha na vestical*/
+    /*align-content: space-around/*espaços iguais ao redor do elementos*/
+    /*align-content: space-between/*espaços iguais entre do elementos*/
+    /*align-content: space-evenly/*espaços iguais ao redor do elementos so que continuos*/
+
+    /*Alinhamento dos itens na celula da grid */
+    /*justify-items:--> Alinha na horizontal*/
+    /* justify-items: center; */
+    /*align-items: --> alinhamento na vertical*/
+    /* align-items: center; */
+
+
+}
+.container > div {
+    background-color: #7159c1;
+    width: 50%;
+    height: 50%;
+}
+
+.center{
+    /*ALinhamento do elemento individualmente*/
+    justify-self: center;
+    align-self: center;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Click</title>
+    <style>
+        #block{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+        #block p{
+            width: 20px;
+            height: 20px;
+            background-color: black;
+        }
+
+        #bloco{
+            display: flex;
+            width: 40px;
+            height: 40px;
+            background-color: rgb(15, 42, 197);
+            margin-top: 10px;
+            cursor: pointer;
+            transition: 1s;
+            padding: 0;
+            flex-direction: column;
+            border-radius: 10px;
+
+        }
+
+        #bloco:hover{
+            background-color: darkblue;
+        }
+
+        #bloco ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            color: white;
+            /* display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center; */
+        }
+
+        #bloco ul li {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(212, 12, 179);
+            width: 0%;
+            margin: 5px;
+            padding: 3px;
+            font-family: 'Fira Code';
+            opacity: 0;
+            transition: .8s;
+            border-radius: 5px;
+        }
+
+        #bloco ul li:hover {
+            background-color: violet;
+        }
+
+        #bloco button {
+            display: flex;
+            width: 40px;
+            height: 40px;
+            padding: 0;
+            margin: 0;
+            font-size: 22px;
+            justify-content: center;
+            background-color: transparent;
+            border: none;
+            color: #fff;
+            
+        }
+
+        #bloco header {
+            height: 40px;
+            width: 100%;
+
+        }
+
+    </style>
+</head>
+<body>
+    <!-- <div id='position'></div>
+    <div id="block">
+        <p>
+
+        </p>
+    </div> -->
+    
+    <div id="bloco">
+        <header>
+            <button>...</button>
+        </header>
+        <!-- <p>...</p> -->
+        <ul>
+            <li>Inicio</li>
+            <li>Home</li>
+            <li>User</li>
+            <li>Login</li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

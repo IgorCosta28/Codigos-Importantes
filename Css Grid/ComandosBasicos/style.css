@@ -1,0 +1,59 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    background:#7159c1;
+}
+
+.container {
+    display: grid;/*Iniciar o grid*/
+    grid-template-columns: 3fr 1fr;/*Crias as colunas medida fr(flex)*/
+    grid-template-rows: 20vh 70vh 10vh;/*Cria as linhas*/
+    /* grid-gap: 20px;Cria espacoes entres os elementos */
+    /* grid-column-gap: 10px;
+    grid-row-gap: 20px;*/ /*Espeficiar os espaços*/
+    grid-template-areas: "h h" /*Especificar as posicoes de como os elementos devem ficar no body*/
+                         "m a"
+                         "f f";
+}
+
+
+header{
+    background: yellow;
+    height: 100px;
+    /*grid-column: 1/3;/*Mesmo de grid-column-start e grid-column-end*/
+    /*grid-column-start: 1;Diz aonde o elemento deve comecar na coluna*/
+    /*grid-column-end:3 ;/*Diz aonde o elemento deve terninar na coluna*/
+    /*grid-row-start:3 ;/*Diz aonde o elemento deve comecar na linha*/
+    /*grid-row-end: 4;/*Diz aonde o elemento deve terminar na linha*/
+    grid-area: h;/*Adiciona os posicoes no elementos, deacordo com as especificacoes adicinadas*/
+}
+
+main{
+    background: blue;
+    /* height: 100px; */
+    /* grid-column-start: 1;
+    grid-column-end: 2; */
+    grid-area: m;/*Adiciona os posicoes no elementos, deacordo com as especificacoes adicinadas*/
+
+}
+
+aside{
+    background: green;
+    /* height: 100px; */
+    /* grid-column-start: 2;
+    grid-column-end: 3; */
+    grid-area: a;/*Adiciona os posicoes no elementos, deacordo com as especificacoes adicinadas*/
+
+}
+
+footer{
+    background: red;
+    height: 100px;
+    /* grid-column-start: 1;
+    grid-column-end: 3; */
+    grid-area: f;/*Adiciona os posicoes no elementos, deacordo com as especificacoes adicinadas*/
+
+}
+
+

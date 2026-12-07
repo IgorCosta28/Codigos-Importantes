@@ -1,0 +1,91 @@
+:root{
+    --primary_color-- : #FD951Fcc;
+}
+
+html{
+    font-family: 'Nunito';
+}
+
+body{
+    background-color: #130f0d;
+    color: #ffffff;
+}
+
+.boards {
+    display: flex;
+    margin-top: 32px;
+}
+
+.board {
+    background-color: #141316;
+    border: 1px solid #FD951F11;
+    border-radius: 14px;
+
+    margin: 0 16px;
+}
+
+.board h3 {
+    display: flex;
+    justify-content: space-between;
+    
+    align-items: center;
+    padding: 16px;
+    margin: 0;
+    color: var(--primary_color--);
+}
+.board h3 span{
+    font-size: 25px;
+    cursor: pointer;
+}
+.dropzone{
+    padding: 16px;
+    min-width: 332px;
+    min-height: 200px;
+}
+
+.card {
+    background-color: #1A1A1C;
+    padding: 16px;
+    box-shadow: 0 2px 2px -1px var(--primary_color--);
+    width: 250px;
+    margin: 25px 0;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.status{
+    width: 30px;
+    height: 8px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+
+.status.green{
+    background-color: #23d2ac;
+}
+
+.status.blue{
+    background-color: #33adff;
+}
+
+.status.red{
+    background-color: red;
+}
+
+.highlight{
+    background-color: #FD951F08;
+}
+
+.card,.dropzone{
+    transition: 400ms;
+}
+
+.is-dragging{  
+    opacity: 0.3;
+    cursor: move;
+}
+
+.over{
+    background-color: #4cd13711;
+}
